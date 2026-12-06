@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# macinfo launcher - runs the TUI from wherever this script lives.
+here="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+exec env PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}" python3 -m macinfo "$@"
